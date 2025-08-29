@@ -18,3 +18,4 @@ See also the accompanying Compass Security blog post [Bypassing BitLocker Encryp
 | Hardware | Boot.wim version / size / construction | Reboot mechanism (direct / recovery environment) | Comments |
 |----------|----------------------------------------|--------------------------------------------------|----------|
 | Lenovo Thinkpad X1 Carbon Gen 11 21HMCTO1WW | Windows 10 1709, 312MB, Windows Setup removed, [details](https://github.com/martanne/bitpixie/issues/3#issuecomment-3001659622) | Direct | See video above |
+| HP ProBook 440 G9 | default that comes with git clone & make | ?? | Struggled with too big offset (integer overflow). Had to obtain BCD via USB as cmd was disabled in advanced start options |
